@@ -1,5 +1,3 @@
-# ATR - Advanced Technologies: Reforged | Official Wiki
-
-## Home
+## Welcome!
 
 Welcome to **ATR**'s official wiki!
