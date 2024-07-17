@@ -1,3 +1,3 @@
 - [Home](home)
 - **Gameplay**
-  - [Navigation](Gameplay---Navigation)
+  - [Navigation](Gameplay-‐-Navigation)
